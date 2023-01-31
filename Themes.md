@@ -16,7 +16,7 @@
 
 ## 2023
 - Cryptids in predicaments
-- Fattest bird
+- The fattest birds you've ever seen
 - There's always tomorrow
 - Within stabbing range
 - Wired
