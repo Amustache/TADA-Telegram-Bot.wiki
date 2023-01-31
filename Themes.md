@@ -1,5 +1,4 @@
-
-2021:
+## 2021
 - This Made Me Feel New Feels
 - I Don't Know What's Going On
 - Weirdest Material
@@ -7,7 +6,7 @@
 - Meowgical
 - Splashy Sass
 
-2022:
+## 2022
 - Y̶̔ ̕ ̛͝ ͎g̵̾n̵̎a̴̾i̴̕ ̒̈i̵̇h̷͘ ̴͘y̷͝g̵̍n̶̕ a
 - I Swear I Saw This In a Dream Once
 - The horror within
@@ -15,12 +14,19 @@
 - Goblincore, fairycore, *core
 - Things That Helped Me Survive Lockdown
 
-Others propositions:
+## 2023
+- Cryptids in predicaments
+- Fattest bird
+- There's always tomorrow
+- Within stabbing range
+- Wired
+- Imaginaaaaaaaaaaaiaiaiation
+
+## Not used/discarded (so far?)
 - Things we didn't know we needed
 - Didn't Know I Wanted That
 - Only One Thing
 - I Kant Even
-- Imaginaaaaaaaaaaaiaiaiation
 - We can do better
 - Reject modernity, embrace tradition
 - Art-ctivism
@@ -28,7 +34,3 @@ Others propositions:
 - Fighting my own way
 - Within stabbing range
 - There's moments where fighting is required
-- There's always tomorrow
-- The fattest birds you've ever seen
-- Wired
-- Cryptids in predicaments
